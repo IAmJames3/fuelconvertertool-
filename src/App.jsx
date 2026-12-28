@@ -496,6 +496,17 @@ Convert fuel purchases between the United States, Canada, and Mexico into the un
   />
 </section>
 
+<section id="fuel-guides" className="card seoText" aria-labelledby="fuel-guides-heading">
+  <h2 id="fuel-guides-heading">Practical guides for cross-border fill-ups</h2>
+  <h3><a href="/how-to-record-fuel-purchases-across-borders.html">How to record a Canadian, U.S. or Mexican fuel receipt</a></h3>
+  <p>Follow three complete example receipts from the pump to your fuel-tracking app, including odometer, quantity, price and total.</p>
+  <h3><a href="/gallons-vs-liters-for-fuel-tracking-apps.html">Convert liters to U.S. gallons (and back)</a></h3>
+  <p>Use conversion tables, price formulas and examples of how the wrong volume can distort fuel economy.</p>
+  <h3><a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">Convert kilometers and miles on your odometer</a></h3>
+  <p>See what to enter in your app when your dashboard changes units at the border, and how to avoid a bad mileage entry.</p>
+  <p><a href="/why-i-built-fuel-converter-tool.html">Why I built Fuel Converter Tool</a></p>
+</section>
+
 <section className="card saveCard">
   <h2>Last Entry Saved Automatically</h2>
 
@@ -632,53 +643,7 @@ Convert fuel purchases between the United States, Canada, and Mexico into the un
     Yes. Fuel Converter Tool is free to use.
   </p>
       </section>
-<section className="seoText">
-  <h2>Learn More About Fuel Tracking Conversions</h2>
 
-  <p>
-    These guides explain common fuel-tracking conversion problems for drivers
-    traveling between the United States, Canada, and Mexico.
-  </p>
-
-  <h3>
-    <a href="/how-to-record-fuel-purchases-across-borders.html">
-      Cross-Border Fuel Guide
-    </a>
-  </h3>
-  <p>
-    Learn how to record fuel purchases made in another country when your
-    fuel-tracking app expects different units or currency.
-  </p>
-
-  <h3>
-    <a href="/gallons-vs-liters-for-fuel-tracking-apps.html">
-      Gallons vs Liters Guide
-    </a>
-  </h3>
-  <p>
-    Understand why gallons and liters matter when recording fuel purchases in
-    fuel-tracking apps.
-  </p>
-
-  <h3>
-    <a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">
-      Miles vs Kilometers Guide
-    </a>
-  </h3>
-  <p>
-    Learn why odometer readings in miles or kilometers can affect fuel economy
-    tracking and vehicle records.
-  </p>
-
-  <h3>
-    <a href="/why-i-built-fuel-converter-tool.html">
-      Why I Built Fuel Converter Tool
-    </a>
-  </h3>
-  <p>
-    Read the real-world problem that led to creating Fuel Converter Tool.
-  </p>
-</section>
 
       
 <footer className="footer">

@@ -1,165 +1,104 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallons to Liters and Liters to Gallons for Fuel Tracking</title>
+  <meta name="description" content="Convert U.S. gallons to liters or liters to gallons, find common quantities in conversion charts, and convert fuel prices without corrupting your MPG." />
   <link rel="canonical" href="https://fuelconvertertool.com/gallons-vs-liters-for-fuel-tracking-apps.html" />
-
-  <title>Gallons vs Liters for Fuel-Tracking Apps</title>
-
-<meta
- name="description"
- content="Learn the difference between gallons and liters when tracking fuel purchases. Understand why fuel amounts can become confusing when traveling between the United States, Canada, and Mexico."
-/>
-
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <meta name="theme-color" content="#2563eb" />
   <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-        sans-serif;
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.7;
-      color: #111827;
-      background: #f9fafb;
-    }
-
-    .container {
-      background: white;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-    }
-
-    h1,
-    h2 {
-      color: #111827;
-    }
-
-    a {
-      color: #2563eb;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .back-link {
-      margin-top: 30px;
-      display: inline-block;
-      font-weight: 600;
-    }
-  </style>
-
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px 48px; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; color: #111827; background: #f9fafb; }
+    .container { max-width: 850px; margin: 0 auto; background: #fff; padding: clamp(20px, 5vw, 40px); border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h1 { font-size: clamp(1.85rem, 4.5vw, 2.6rem); line-height: 1.18; margin: 1rem 0; }
+    h2 { font-size: 1.4rem; line-height: 1.3; margin: 2rem 0 .75rem; }
+    h3 { font-size: 1.1rem; margin: 1.3rem 0 .5rem; }
+    a { color: #1d4ed8; text-underline-offset: 2px; }
+    a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+    .brand { font-weight: 700; }
+    .lead { font-size: 1.1rem; color: #374151; }
+    .callout { border-left: 4px solid #2563eb; background: #eff6ff; border-radius: 6px; padding: 14px 18px; margin: 1.25rem 0; }
+    .callout > :first-child { margin-top: 0; }
+    .callout > :last-child { margin-bottom: 0; }
+    .table-wrap { overflow-x: auto; border: 1px solid #dbe2ea; border-radius: 8px; margin: 1rem 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 300px; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; color: #374151; font-weight: 600; padding: 10px 12px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+    thead th { background: #eff6ff; }
+    tbody tr:last-child > * { border-bottom: 0; }
+    .cta { display: inline-block; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .small { color: #4b5563; font-size: .9rem; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; }
+    footer ul { padding-left: 1.25rem; }
+</style>
 </head>
-
 <body>
-  <div class="container">
-    <h1>Gallons vs Liters for Fuel-Tracking Apps</h1>
+  <main class="container">
+    <header><a class="brand" href="/">← Fuel Converter Tool</a></header>
+    <article>
+      <h1>Gallons vs. Liters for Fuel-Tracking Apps</h1>
 
-<p>
-  One of the most common sources of confusion when tracking fuel purchases
-  is the difference between gallons and liters. If you regularly travel
-  between the United States, Canada, and Mexico, you will likely encounter
-  both measurement systems.
-</p>
+<p class="lead">If your fuel receipt is in liters but your tracking app expects U.S. gallons, divide the liters by 3.785411784. If the receipt is in U.S. gallons but the app expects liters, multiply the gallons by that number. The price per unit also needs a separate conversion.</p>
+<div class="callout"><strong>Quick conversion:</strong> 1 US gal ≈ 3.78541 L; 1 L ≈ 0.264172 US gal. <a href="/#converter">Convert your fuel amount and price together.</a></div>
+<h2>Liters to U.S. gallons conversion chart</h2>
+<p>Drivers buying fuel in Canada or Mexico will usually see liters on the receipt. These amounts are rounded to two decimal places, the same level of precision used in the converter's fuel-amount output.</p>
+<div class="table-wrap"><table><caption>Liters to U.S. gallons</caption><thead><tr><th scope="col">Liters (L)</th><th scope="col">U.S. gallons</th></tr></thead><tbody>
+<tr><th scope="row">10</th><td>2.64</td></tr>
+<tr><th scope="row">20</th><td>5.28</td></tr>
+<tr><th scope="row">30</th><td>7.93</td></tr>
+<tr><th scope="row">40</th><td>10.57</td></tr>
+<tr><th scope="row">45</th><td>11.89</td></tr>
+<tr><th scope="row">50</th><td>13.21</td></tr>
+<tr><th scope="row">60</th><td>15.85</td></tr>
+<tr><th scope="row">75</th><td>19.81</td></tr>
+<tr><th scope="row">100</th><td>26.42</td></tr>
+</tbody></table></div>
+<h2>U.S. gallons to liters conversion chart</h2>
+<div class="table-wrap"><table><caption>U.S. gallons to liters</caption><thead><tr><th scope="col">U.S. gallons</th><th scope="col">Liters (L)</th></tr></thead><tbody>
+<tr><th scope="row">5</th><td>18.93</td></tr>
+<tr><th scope="row">10</th><td>37.85</td></tr>
+<tr><th scope="row">12</th><td>45.42</td></tr>
+<tr><th scope="row">15</th><td>56.78</td></tr>
+<tr><th scope="row">20</th><td>75.71</td></tr>
+<tr><th scope="row">25</th><td>94.64</td></tr>
+<tr><th scope="row">30</th><td>113.56</td></tr>
+</tbody></table></div>
+<h2>Example: converting the amount and price on a Canadian receipt</h2>
+<p>A hypothetical Canadian gas receipt shows 50.00 L at CA$1.60/L, for a total of CA$80.00. Your app uses U.S. gallons.</p>
+<ol>
+  <li>Quantity: 50 ÷ 3.785411784 = about 13.21 US gal.</li>
+  <li>Price in the original currency per gallon: CA$1.60 × 3.785411784 = about CA$6.06/gal.</li>
+  <li>If the app uses dollars in another currency, convert that price and the total too. At an illustrative CA$1 = US$0.74, the price is approximately US$4.48/gal and the total is US$59.20.</li>
+</ol>
+<p>Multiplying the rounded displayed quantity by the rounded displayed price can give a slightly different total. Use the converted receipt total or the actual settled card charge if it is available and you are tracking exact expenses.</p>
+<h2>Example: converting U.S. gallons to liters</h2>
+<p>A U.S. receipt shows 14.00 gallons at US$3.50/gal. A metric fuel log expects liters: 14 × 3.785411784 ≈ 53.00 L. Divide US$3.50 by 3.785411784 for about US$0.92/L before doing any currency conversion. The whole fuel purchase remains US$49.00 until you convert its currency.</p>
+<h2>Which gallon? U.S. versus imperial</h2>
+<p>A U.S. gallon is about 3.78541 L. An imperial gallon is about 4.54609 L, roughly 20% larger. They are not interchangeable. This converter is designed for U.S., Canadian and Mexican fuel purchases: its gallon option means <strong>U.S. gallons</strong>. If your app uses imperial gallons, don't copy U.S.-gallon results directly. Convert liters using 4.54609 instead.</p>
+<h2>Why using the wrong volume distorts MPG</h2>
+<p>Suppose you drove 300 miles and your next full fill-up was 45 L. The actual fuel amount is about 11.89 US gal, giving roughly 25.24 mpg (300 ÷ 11.8877). If you accidentally enter 45 gallons, your app calculates only 6.67 mpg. It looks as though your car suddenly became far less efficient, even though the only change was a unit-entry mistake.</p>
+<p>For metric fuel consumption, liters per 100 km = liters used ÷ kilometers driven × 100. Compare only like units, and track partial fill-ups as required by your app rather than assuming every purchase represents fuel consumed since the previous purchase.</p>
+<h2>How to use Fuel Converter Tool</h2>
+<ol>
+  <li>Choose the country where you filled up and the preset matching your tracking app's format.</li>
+  <li>Enter the receipt's fuel amount and select Liters or Gallons as appropriate. Enter its unit price and currency if you also need the costs.</li>
+  <li>In Converted Results, copy the <strong>Fuel Purchased</strong> value under Use in Tracking App. If needed, also copy Fuel Price Comparison and Total Fuel Cost.</li>
+</ol>
+<p>If you need to convert mileage, read the <a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">miles and kilometers guide</a>. For a complete receipt including currency and odometer, read the <a href="/how-to-record-fuel-purchases-across-borders.html">cross-border fuel guide</a>.</p>
+<p class="small">Examples are illustrative, not actual receipts. Sources for unit definitions and fuel-economy conversion: <a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8">NIST conversion factors</a>.</p>
 
-<p>
-  Fuel-tracking apps work best when fuel purchases are entered using a
-  consistent unit of measurement. Problems arise when the fuel pump displays
-  one unit and your app expects another.
-</p>
-
-<h2>Some Countries Use Gallons and Others Use Liters</h2>
-
-<p>
-  In the United States, fuel is typically sold by the gallon. In Canada and
-  Mexico, fuel is typically sold by the liter.
-</p>
-
-<p>
-  This means that a fuel purchase that appears straightforward at the pump
-  can become more complicated when recording it in a fuel-tracking app.
-</p>
-
-<h2>Why This Matters for Fuel Tracking</h2>
-
-<p>
-  Many fuel-tracking apps allow you to choose a preferred fuel unit during
-  setup. Once selected, most users leave those settings unchanged.
-</p>
-
-<p>
-  If your app is configured for gallons but your fuel receipt shows liters,
-  entering the fuel amount incorrectly can affect fuel economy calculations,
-  cost tracking, and long-term vehicle records.
-</p>
-
-<h2>How Many Liters Are in a Gallon?</h2>
-
-<p>
-  One U.S. gallon equals approximately 3.785 liters.
-</p>
-
-<p>
-  That means:
-</p>
-
-<ul>
-  <li>10 gallons = approximately 37.85 liters</li>
-  <li>15 gallons = approximately 56.78 liters</li>
-  <li>20 gallons = approximately 75.71 liters</li>
-</ul>
-
-<p>
-  While the math is simple, repeatedly making these conversions while
-  traveling can become frustrating and increase the risk of mistakes.
-</p>
-
-<h2>A Better Approach</h2>
-
-<p>
-  Rather than manually converting fuel purchases, Fuel Converter Tool allows
-  you to enter the fuel amount exactly as it appears on the pump and convert
-  it into the format your fuel-tracking app expects.
-</p>
-
-<p>
-  The tool also converts fuel prices, odometer readings, and currency values
-  between the United States, Canada, and Mexico.
-</p>
-
-<h2>Keep Your Records Consistent</h2>
-
-<p>
-  Consistent records make it easier to compare fuel economy, identify
-  changes in vehicle performance, and maintain accurate fuel history over
-  time.
-</p>
-
-<p>
-  Whether you purchase fuel in gallons or liters, using the correct unit in
-  your fuel-tracking app helps ensure your records remain accurate.
-</p>
-
-
-<h2>Related Fuel-Tracking Guides</h2>
-
-<ul>
-    <li><a href="/how-to-record-fuel-purchases-across-borders.html">How to record fuel purchases across borders</a></li>
-    <li><a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">Miles vs. kilometers for fuel-tracking apps</a></li>
-</ul>
-
-<p>
-  <a href="/">
-    Use Fuel Converter Tool to Convert Your Next Fuel Purchase →
-  </a>
-</p>
-
-<a class="back-link" href="/">← Return to Fuel Converter Tool</a>
-
-  </div>
+    </article>
+    <footer>
+      <h2>Related fuel-tracking guides</h2>
+      <ul>
+<li><a href="/how-to-record-fuel-purchases-across-borders.html">Record an entire cross-border fuel purchase</a></li>
+<li><a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">Convert odometer readings between miles and kilometers</a></li>
+        <li><a href="/why-i-built-fuel-converter-tool.html">Why I built Fuel Converter Tool</a></li>
+      </ul>
+      <a href="/#converter" class="cta">Open the free fuel converter →</a>
+    </footer>
+  </main>
 </body>
 </html>
