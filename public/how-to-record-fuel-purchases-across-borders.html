@@ -1,185 +1,114 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Log Cross-Border Fuel Purchases | Fuel Converter Tool</title>
+  <meta name="description" content="Convert Canadian, U.S. and Mexican gas receipts into your fuel app&#x27;s miles, kilometers, gallons, liters and currency with examples and a checklist." />
   <link rel="canonical" href="https://fuelconvertertool.com/how-to-record-fuel-purchases-across-borders.html" />
-
-  <title>How to Record Fuel Purchases Across Borders in Your Fuel-Tracking App</title>
-
-<meta
- name="description"
- content="Learn how to record fuel purchases made in the United States, Canada, and Mexico in your preferred fuel-tracking app. Convert miles, kilometers, gallons, liters, and currency quickly and accurately."
-/>
-
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <meta name="theme-color" content="#2563eb" />
   <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-        sans-serif;
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.7;
-      color: #111827;
-      background: #f9fafb;
-    }
-
-    .container {
-      background: white;
-      padding: 30px;
-      border-radius: 16px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-    }
-
-    h1,
-    h2 {
-      color: #111827;
-    }
-
-    a {
-      color: #2563eb;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .back-link {
-      margin-top: 30px;
-      display: inline-block;
-      font-weight: 600;
-    }
-  </style>
-
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px 48px; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; color: #111827; background: #f9fafb; }
+    .container { max-width: 850px; margin: 0 auto; background: #fff; padding: clamp(20px, 5vw, 40px); border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    h1 { font-size: clamp(1.85rem, 4.5vw, 2.6rem); line-height: 1.18; margin: 1rem 0; }
+    h2 { font-size: 1.4rem; line-height: 1.3; margin: 2rem 0 .75rem; }
+    h3 { font-size: 1.1rem; margin: 1.3rem 0 .5rem; }
+    a { color: #1d4ed8; text-underline-offset: 2px; }
+    a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+    .brand { font-weight: 700; }
+    .lead { font-size: 1.1rem; color: #374151; }
+    .callout { border-left: 4px solid #2563eb; background: #eff6ff; border-radius: 6px; padding: 14px 18px; margin: 1.25rem 0; }
+    .callout > :first-child { margin-top: 0; }
+    .callout > :last-child { margin-bottom: 0; }
+    .table-wrap { overflow-x: auto; border: 1px solid #dbe2ea; border-radius: 8px; margin: 1rem 0; }
+    table { border-collapse: collapse; width: 100%; min-width: 300px; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; color: #374151; font-weight: 600; padding: 10px 12px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+    thead th { background: #eff6ff; }
+    tbody tr:last-child > * { border-bottom: 0; }
+    .cta { display: inline-block; background: #2563eb; color: #fff; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .small { color: #4b5563; font-size: .9rem; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; }
+    footer ul { padding-left: 1.25rem; }
+</style>
 </head>
-
 <body>
-  <div class="container">
-    <h1>How to Record Fuel Purchases Across Borders in Your Fuel-Tracking App</h1>
+  <main class="container">
+    <header><a class="brand" href="/">← Fuel Converter Tool</a></header>
+    <article>
+      <h1>How to Record Fuel Purchases Across Borders</h1>
 
-<p>
-  I track every fuel purchase because it helps me monitor fuel economy, identify
-  changes in fuel efficiency, and keep an eye on the overall health of my
-  vehicle. Everything works perfectly until I cross the border.
-</p>
-
-<p>
-  When I travel into Canada, I usually change my vehicle's display from miles
-  to kilometers so it's easier to read speed limits and road signs. The problem
-  is that changing the display often changes the odometer too. Suddenly, the
-  mileage I need to record is no longer in miles.
-</p>
-
-<p>
-  Then I pull up to the fuel pump and of course fuel is sold in liters and
-  priced in Canadian dollars. My fuel-tracking app still expects miles,
-  gallons, and U.S. dollars. Before I can enter a single fuel purchase, I have
-  to convert the odometer reading, fuel price, and fuel amount into the format
-  my fuel-tracking app expects.
-</p>
-
-<p>
-  For years, I found myself writing everything down and hoping I remembered to
-  convert it later. Other times I would try to do the math on the spot and hope
-  I did it correctly. Fuel Converter Tool was created to solve that problem.
-</p>
-
-
-<h2>Why Cross-Border Fuel Purchases Are Challenging</h2>
-
-<p>
-  The United States typically uses miles, gallons, and U.S. Dollars (USD).
-  Canada and Mexico typically use kilometers, liters, and their local
-  currencies.
-</p>
-
-<p>
-  That means a fill-up in another country might give you information that
-  looks something like this:
-</p>
-
-<ul>
-  <li>Odometer: 82,315 km</li>
-  <li>Fuel Price: CA$1.67 per liter</li>
-  <li>Fuel Purchased: 54.3 liters</li>
-</ul>
-
-<p>
-  If your fuel-tracking app expects miles, gallons, and U.S. Dollars,
-  those values cannot be entered directly without conversion.
-</p>
-
-<h2>The Solution</h2>
-
-<p>
-  Fuel Converter Tool was built to simplify this process.
-</p>
-
-<p>
-  Instead of manually converting multiple measurements and currencies,
-  simply:
-</p>
-
+<p class="lead">Bought gas in Canada, the United States or Mexico and need to log it in a fuel-tracking app that uses different units? Convert the odometer, amount of fuel, price per unit and currency so one fill-up fits your existing vehicle records.</p>
+<div class="callout"><strong>What you need:</strong> your receipt or pump readout, the odometer reading and the measurement units and currency your tracking app expects. <a href="/#converter">Use the free Fuel Converter Tool</a> to convert them together.</div>
+<h2>Why crossing the border creates a fuel-log problem</h2>
+<p>I built the tool because when driving in Canada, I switch my vehicle's display to kilometers to read local road signs. My fuel-tracking app still expects miles, U.S. gallons and U.S. dollars. Each Canadian fill-up used to mean several separate calculations. Read more about <a href="/why-i-built-fuel-converter-tool.html">why I built it</a>.</p>
+<div class="table-wrap"><table><caption>Common fuel purchase and tracking formats</caption><thead><tr><th scope="col">Country</th><th scope="col">Dashboard distance (typical)</th><th scope="col">Fuel sold by</th><th scope="col">Currency</th></tr></thead><tbody>
+<tr><th scope="row">United States</th><td>Miles (mi)</td><td>U.S. gallon</td><td>USD</td></tr>
+<tr><th scope="row">Canada</th><td>Kilometers (km)</td><td>Liter (L)</td><td>CAD</td></tr>
+<tr><th scope="row">Mexico</th><td>Kilometers (km)</td><td>Liter (L)</td><td>MXN</td></tr>
+</tbody></table></div>
+<p>Your dashboard can be set differently from the country you're in. Verify the unit beside the odometer instead of assuming it matches the pump.</p>
+<h2>Example 1: Canadian gas purchase entered in a U.S. fuel app</h2>
+<p>Suppose your receipt shows 42 liters at CA$1.50 per liter and a total of CA$63.00. Your dashboard shows 80,000 km. Your tracking app expects miles, U.S. gallons and USD. For illustration, assume CA$1 = US$0.74; this is not today's exchange rate.</p>
+<div class="table-wrap"><table><caption>Canadian receipt and converted tracking entry</caption><thead><tr><th scope="col">Entry</th><th scope="col">Original values</th><th scope="col">Enter in U.S. app (approx.)</th></tr></thead><tbody>
+<tr><th scope="row">Odometer</th><td>80,000 km</td><td>49,710 mi</td></tr>
+<tr><th scope="row">Fuel purchased</th><td>42.00 L</td><td>11.10 US gal</td></tr>
+<tr><th scope="row">Price per unit</th><td>CA$1.50/L</td><td>US$4.20/gal</td></tr>
+<tr><th scope="row">Total fuel cost</th><td>CA$63.00</td><td>US$46.62</td></tr>
+</tbody></table></div>
+<p>The math: divide kilometers by 1.609344, divide liters by 3.785411784, multiply the price per liter by 3.785411784 and by 0.74, and multiply the total by 0.74. Do not convert just the currency: CA$1.50/L would still be a price per liter.</p>
+<h2>Example 2: U.S. gas purchase entered in a Canadian fuel app</h2>
+<p>Going the other direction? Assume your U.S. receipt shows 12 U.S. gallons at US$3.25 per gallon (US$39.00 total), and a dashboard reading of 50,000 mi. Using the same illustrative exchange rate of CA$1 = US$0.74:</p>
+<div class="table-wrap"><table><caption>U.S. receipt and Canadian tracking entry</caption><thead><tr><th scope="col">Entry</th><th scope="col">Original values</th><th scope="col">Enter in Canadian app (approx.)</th></tr></thead><tbody>
+<tr><th scope="row">Odometer</th><td>50,000 mi</td><td>80,467 km</td></tr>
+<tr><th scope="row">Fuel purchased</th><td>12.00 US gal</td><td>45.42 L</td></tr>
+<tr><th scope="row">Price per unit</th><td>US$3.25/gal</td><td>CA$1.16/L</td></tr>
+<tr><th scope="row">Total fuel cost</th><td>US$39.00</td><td>CA$52.70</td></tr>
+</tbody></table></div>
+<p>Multiply gallons by 3.785411784 to get liters. To convert price, divide US$3.25 by 3.785411784 and divide by 0.74. Convert the whole receipt amount separately.</p>
+<h2>Example 3: Mexican gas purchase entered in a U.S. fuel app</h2>
+<p>For a hypothetical Mexican fill-up of 45 liters at MX$24.00/L, the receipt total is MX$1,080. Suppose your odometer reads 90,000 km and the illustrative exchange rate is MX$1 = US$0.055.</p>
+<div class="table-wrap"><table><caption>Mexican receipt and converted tracking entry</caption><thead><tr><th scope="col">Entry</th><th scope="col">Original values</th><th scope="col">Enter in U.S. app (approx.)</th></tr></thead><tbody>
+<tr><th scope="row">Odometer</th><td>90,000 km</td><td>55,923 mi</td></tr>
+<tr><th scope="row">Fuel purchased</th><td>45.00 L</td><td>11.89 US gal</td></tr>
+<tr><th scope="row">Price per unit</th><td>MX$24.00/L</td><td>US$5.00/gal</td></tr>
+<tr><th scope="row">Total fuel cost</th><td>MX$1,080.00</td><td>US$59.40</td></tr>
+</tbody></table></div>
+<p>To convert pesos per liter to dollars per U.S. gallon, multiply the peso price by the USD-per-peso rate and 3.785411784. For the example, 24 × 0.055 × 3.785411784 ≈ US$5.00/gal.</p>
+<h2>How to enter a cross-border fill-up using the converter</h2>
 <ol>
-  <li>Enter the values exactly as they appear.</li>
-  <li>Select the country where you purchased fuel.</li>
-  <li>Select the country and units your fuel-tracking app uses.</li>
-  <li>Copy the converted values into your fuel-tracking app.</li>
+  <li>Open the <a href="/#converter">fuel converter</a>. Under <strong>Where are you filling up?</strong>, select the country on the receipt.</li>
+  <li>Under <strong>My Tracking App Uses</strong>, select the country preset matching the units and currency in your existing fuel log.</li>
+  <li>Enter the odometer number and select the actual miles or km unit. Override the preset if the dashboard uses a different unit.</li>
+  <li>Enter the price per unit and its currency, and the amount dispensed in the actual fuel unit. Replace any numbers saved from an earlier fill-up.</li>
+  <li>Check the exchange-rate date and whether the rate is current, saved or estimated. Copy the converted odometer, fuel amount and price or total needed by your app.</li>
+  <li>If your tracking app asks for a full or partial fill-up, record that accurately as well. Save the original receipt for reference.</li>
 </ol>
-
-<p>
-  The tool converts odometer readings, fuel prices, fuel amounts, and fuel
-  purchase totals between the United States, Canada, and Mexico.
-</p>
-
-<h2>Who This Helps</h2>
-
-<p>
-  Fuel Converter Tool is useful for:
-</p>
-
+<h2>What about credit-card charges and rounding?</h2>
+<p>The converter estimates the total from price times quantity and its available exchange rate. Your receipt total can differ slightly from multiplying rounded numbers. A foreign card payment may also use a different rate or include fees. For exact expense tracking, use your actual settled amount in the app's currency when available, and keep the original quantity. If the app needs a price per unit, divide that settled fuel cost by the converted quantity. Exclude non-fuel items if they aren't part of your fuel expense.</p>
+<p>Do not round each calculation prematurely. The displayed prices and volumes are rounded for convenience, so multiplying the two displayed values may differ from the converted total by a few cents.</p>
+<h2>Before you save the entry</h2>
 <ul>
-  <li>Fuelly users</li>
-  <li>Fuelio users</li>
-  <li>Drivvo users</li>
-  <li>Simply Auto users</li>
-  <li>Truck drivers</li>
-  <li>RV owners</li>
-  <li>Snowbirds</li>
-  <li>Cross-border travelers</li>
-  <li>Drivers using other fuel-tracking apps</li>
+  <li>Check the odometer unit and ensure the new reading is plausible compared with the last one.</li>
+  <li>Check that liters haven't been entered as gallons (or vice versa).</li>
+  <li>Check that the unit price and total are in the same currency and that the fuel quantity has been converted.</li>
+  <li>Keep the existing fuel-log format consistent across the trip.</li>
 </ul>
+<p>For only one conversion, see the <a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">odometer conversion guide</a> or <a href="/gallons-vs-liters-for-fuel-tracking-apps.html">gallons and liters guide</a>.</p>
+<p class="small">All receipt examples are hypothetical and use stated exchange rates for teaching; they are not historical transactions or live quotes. Unit factors: <a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8">NIST conversion factors</a>. Reference exchange rates are indicative rather than exact transaction rates; see <a href="https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/">Bank of Canada exchange-rate background</a>.</p>
 
-<h2>Spend Less Time Converting and More Time Driving</h2>
-
-<p>
-  Fuel purchases should help you maintain accurate records, not create a
-  math problem every time you cross a border.
-</p>
-
-<p>
-  Fuel Converter Tool was created to make those conversions quick, simple,
-  and accurate.
-</p>
-
-
-<h2>Related Fuel-Tracking Guides</h2>
-
-<ul>
-    <li><a href="/gallons-vs-liters-for-fuel-tracking-apps.html">Gallons vs. liters for fuel-tracking apps</a></li>
-    <li><a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">Miles vs. kilometers for fuel-tracking apps</a></li>
-</ul>
-
-<p>
-  <a href="/">
-    Use Fuel Converter Tool to Convert Your Next Fuel Purchase →
-  </a>
-</p>
-
-<a class="back-link" href="/">← Return to Fuel Converter Tool</a>
-
-  </div>
+    </article>
+    <footer>
+      <h2>Related fuel-tracking guides</h2>
+      <ul>
+<li><a href="/gallons-vs-liters-for-fuel-tracking-apps.html">Convert liters and U.S. gallons for fuel tracking</a></li>
+<li><a href="/miles-vs-kilometers-for-fuel-tracking-apps.html">Convert your odometer between miles and kilometers</a></li>
+        <li><a href="/why-i-built-fuel-converter-tool.html">Why I built Fuel Converter Tool</a></li>
+      </ul>
+      <a href="/#converter" class="cta">Open the free fuel converter →</a>
+    </footer>
+  </main>
 </body>
 </html>
